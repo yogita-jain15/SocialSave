@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SocialSave" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Color (Main UI color, like app bar background) -->
+        <item name="colorPrimary">@color/my_primary_color</item>
+        <item name="colorPrimaryVariant">@color/my_primary_variant</item>
+
+        <!-- Secondary Color (Accent elements like FABs, toggles, etc.) -->
+        <item name="colorSecondary">@color/my_secondary_color</item>
+        <item name="colorSecondaryVariant">@color/my_secondary_variant</item>
+
+        <!-- Button Colors -->
+        <item name="colorPrimaryContainer">@color/red</item> <!-- Button background color -->
+        <item name="colorOnPrimaryContainer">@color/white</item> <!-- Button text color -->
+
+        <!-- Status Bar and System Colors -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/dark_gray</item>
+        <item name="android:background">@color/black</item>
+    </style>
+
+    <style name="Theme.SocialSave" parent="Base.Theme.SocialSave" />
+</resources>

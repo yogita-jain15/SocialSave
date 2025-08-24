@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Set the background color to black -->
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+        <item name="colorButtonNormal">@android:color/holo_red_dark</item> <!-- Red background -->
+        <item name="colorControlHighlight">@android:color/holo_red_light</item> <!-- Ripple effect -->
+        <item name="android:textColor">@android:color/white</item> <!-- Optional: Set text color to white -->
+    </style>
+</resources>

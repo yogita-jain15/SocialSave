@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="input_text_color">#FFFFFF</color>
+    <color name="OffWhite_hint_color">#E0E0E0</color>
+    <color name="my_primary_color">#000000</color> <!-- Black: Main background color -->
+    <color name="my_primary_variant">#121212</color> <!-- Slightly lighter black -->
+
+    <!-- Secondary Colors -->
+    <color name="my_secondary_color">#FFC107</color> <!-- Amber: Accent elements -->
+    <color name="my_secondary_variant">#FFB300</color> <!-- Slightly darker amber -->
+
+    <!-- Button Colors -->
+    <color name="red">#FF0000</color> <!-- Bold red for button background -->
+    <color name="white">#FFFFFF</color> <!-- White for button text -->
+
+    <!-- Additional Colors -->
+    <color name="dark_gray">#333333</color> <!-- Dark gray for status bar -->
+</resources>
